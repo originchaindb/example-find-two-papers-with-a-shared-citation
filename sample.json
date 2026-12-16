@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Cloud",
+    "parent": "Data"
+  },
+  {
+    "id": "Rain",
+    "parent": "Data"
+  },
+  {
+    "id": "Wind",
+    "parent": "Maps"
+  },
+  {
+    "id": "Data",
+    "parent": null
+  },
+  {
+    "id": "Maps",
+    "parent": null
+  }
+]
