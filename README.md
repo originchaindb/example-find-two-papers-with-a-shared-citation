@@ -1,6 +1,6 @@
 # Find two papers with a shared citation
 
-**Academic references** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3407) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-two-papers-with-a-shared-citation)
+**Academic references** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3407)
 
 **How can we suggest a related paper?** A reader liked a paper about clouds. Looking for another paper that cites the same source can uncover a useful connection even when their titles differ.
 
